@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Goods</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body id="background">
+    <nav class="navbar" id="navbar">
+        <button class="menubtn" id="menubtn">
+            <img src="./Assets/burger-menu-svgrepo-com.svg" alt="" srcset="" class="burgerimg">
+        </button>
+        <button class="menubtndark" id="menubtndark">
+            <img src="./Assets/burger-menu-svgrepo-com-2.svg" alt="" srcset="" class="burgerimg">
+        </button>
+        <h1 class="header" id="header">
+            NORTH / GOODS
+        </h1>
+        <div class="menulinks">
+            <p class="shoplink" id="shoplink">
+                Shop
+            </p>
+            <p class="coll" id="coll">
+                Collections
+            </p>
+            <p class="about" id="about">
+                About
+            </p>
+        </div>
+        <input type="text" class="srchbox" placeholder="Search" id="srchbox">
+        <img src="./Assets/magnifying-glass-svgrepo-com.svg" alt="" srcset="" class="magglass">
+        <img src="./Assets/magnifying-glass-svgrepo-com-2.svg" alt="" class="magglassdrk">
+        <button class="darkmode" id="darkmode">
+            <img src="./Assets/moon-svgrepo-com.svg" alt="" srcset="" class="moonimg">
+        </button>
+        <button class="lightmode" id="lightmode">
+            <img src="./Assets/sun-2-svgrepo-com.svg" alt="" srcset="" id="sunimg" class="sunimg">
+        </button>
+        <button class="cartbtn" id="cartbtn">
+            <img src="./Assets/cart-shopping-svgrepo-com.svg" alt="" srcset="" class="cartimg">
+        </button>
+        <button class="cartbtndark" id="cartbtndark">
+            <img src="./Assets/cart-shopping-svgrepo-com-2.svg" alt="" srcset="" class="cartimg">
+        </button>
+        <div class="cartnumdiv" id="cartnumdiv">
+            <p class="cartnumber" id="cartnumber">0</p>
+        </div>
+    </nav>
+
+    <section class="herosection">
+        <div class="herodiv" id="herodiv">
+            <div class="herotextdiv">
+                <h1 class="herotext" id="herotext">
+                    Considered essentials. <br>
+                </h1>
+                <p class="smallherotxt" id="smallherotxt">Clean everyday goods, selected with care.</p>
+            </div>
+            <button class="explrbtn" id="explrbtn">
+                Explore all
+            </button>
+        </div>
+    </section>
+
+    <section class="filtersection">
+        <div class="buttonsdiv" id="buttonsdiv">
+            <div class="shopall">
+                <h1 class="shopalltext" id="shopalltext">
+                    Shop all
+                </h1>
+                <p class="products8" id="product">
+                    8 products
+                </p>
+            </div>
+
+            <div class="buttondiv">
+                <button class="filters" id="filters">
+                    <img src="./Assets/filter-svgrepo-com.svg" alt="" class="filtimg"> Filters
+                </button>
+                <button class="filtersdark" id="filterdark">
+                    <img src="./Assets/filter-svgrepo-com-2.svg" alt="" class="filtimgdark"> Filters
+                </button>
+                <button class="featured" id="featured">
+                    Featured
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="productsection" id="productsection">
+        <input type="text" placeholder="Search" class="fltrsrch" id="fltrsrch">
+        <div class="prdnfltr" id="prdnfltr">
+            <div class="filterproduct" id="filterproduct">
+                <div class="fltrtxt">
+                    FILTERS
+                </div>
+                <div class="catgbox" id="catgbox">
+                    <p class="catgtxt" id="catgtxt">
+                        Category
+                    </p>
+                    <fieldset class="chkdlist" id="chkdlist">
+                    <label id="allcat">
+                        <input type="checkbox" name="category" value="electronics" id="inputcatg">
+                        All Categories
+                    </label>
+
+                    <label id="apprl">
+                        <input type="checkbox" name="category" value="accessories" id="apprlcatg">
+                        Apparel
+                    </label>
+
+                    <label id="accr">
+                        <input type="checkbox" name="category" value="audio" id="accrcatg">
+                        Accessories
+                    </label>
+
+                    <label id="homdsk">
+                        <input type="checkbox" name="category" value="audio" id="homdskcatg">
+                        Home & desk
+                    </label>                
+                    </fieldset>
+                </div>
+                    <div class="insidebox">
+                        <p class="avltxt" id="avltxt">
+                            Availability
+                        </p>
+                        <div class="fltrsockbx" id="fltrsockbx">
+                            In stock
+                        </div>
+                    </div>
+                    <div class="insidebtn">
+                        <button class="clrfltbtn" id="clrfltbtn">
+                            Clear filters
+                        </button>
+                    </div>
+            </div>
+            <div class="productcatalog" id="productcatalog">
+                <div class="productcards" id="teacard">
+                    <div class="contentbox"> <!--first product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Everyday Tee
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-101
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $28
+                                    </h1>
+                                    <div class="stockbox" id="stockbox">
+                                        In stock
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="canvascard">
+                    <div class="contentbox"> <!--second product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Canvas Tote
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-102
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $22
+                                    </h1>
+                                    <div class="stockbox2prod" id="stockbox2prod">
+                                        Only 4 left
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="bottlecard">
+                    <div class="contentbox"> <!--third product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Steel Bottle
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-103
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $34
+                                    </h1>
+                                    <div class="stockbox3prod" id="stockbox3prod">
+                                        Sold out
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="deskcard">
+                    <div class="contentbox"> <!--fourth product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Desk Organizer
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-104
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $39
+                                    </h1>
+                                    <div class="stockbox" id="stockbox4">
+                                        In stock
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="notebookcard">
+                    <div class="contentbox"> <!--fifth product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Notebook Set
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-105
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $18
+                                    </h1>
+                                    <div class="stockbox" id="stockbox5">
+                                        In stock
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="pouchcard">
+                    <div class="contentbox"> <!--sixth product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Travel Pouch
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-106
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $26
+                                    </h1>
+                                    <div class="stockbox" id="stockbox6">
+                                        In stock
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="sockscard">
+                    <div class="contentbox"> <!--seventh product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Warm Socks
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-107
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $16
+                                    </h1>
+                                    <div class="stockbox7prod" id="stockbox7prod">
+                                        Only 1 left
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="productcards" id="standcard">
+                    <div class="contentbox"> <!--eighth product-->
+                        <div class="imgslt" id="imgslt">
+                            Product image
+                        </div>
+                        <div class="productdetails" id="productdetails">
+                            <div style="display: flex; flex-direction: column; justify-content: left;">
+                                <div class="prdctname" id="prdctname">
+                                    <h1 class="prdname" id="prdname">
+                                        Phone Stand
+                                    </h1>
+                                    <p class="prdcode" id="prdcode">
+                                        SKU-108
+                                    </p>
+                                </div>
+                                <div class="priceandstock" id="priceandstock">
+                                    <h1 class="price" id="price">
+                                        $24
+                                    </h1>
+                                    <div class="stockbox" id="stockbox8">
+                                        In stock
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="addproductbox">
+                                <button class="addbtn" id="addbtn">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="burgermenusection">
+        <div class="clickmenubox" id="clickmenubox">
+            <div class="broshdng" id="broshdng">
+                Browse
+                <img src="./Assets/cross-small-svgrepo-com.svg" alt="" srcset="" class="closebtn" id="closebtn">
+                <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closebtndark" id="closebtndark">
+            </div>
+            <div class="clsfprods" id="clsfprods">
+                <div class="prodcatg" id="prod1">
+                    Shop all
+                    <p class="catgqty">
+                        08
+                    </p>
+                </div>
+                <div class="prodcatg" id="prod2">
+                    Apparel
+                    <p class="catgqty">
+                        02
+                    </p>
+                </div>
+                <div class="prodcatg" id="prod3">
+                    Accessories
+                    <p class="catgqty">
+                        04
+                    </p>
+                </div>
+                <div class="prodcatg" id="prod4">
+                    Home & desk
+                    <p class="catgqty">
+                        02
+                    </p>
+                </div>
+                <div class="prodcatg" id="prod5">
+                    New Arrivals
+                    <p class="catgqty">
+                        03
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="productoverlay">
+        <div class="sku01" id="sku01">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn1">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn1-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Canvas Tote
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-102 / Accessories
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $22
+                        </p>
+                        <div class="stockbox2prod" id="stockbox2">
+                            Only 4 left
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $22
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku02" id="sku02">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn2">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn2-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Everyday Tee
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-101 / Home & Desk
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $28
+                        </p>
+                        <div class="stockbox" id="stockbox2">
+                            In stock
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $28
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku03" id="sku03">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn3">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn3-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Steel Bottle
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-103 / Home & Desk
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $34
+                        </p>
+                        <div class="stockbox3prod" id="stockbox3prod">
+                            Sold out
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $34
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku04" id="sku04">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn4">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn4-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Desk Organizer
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-104 / Home & Desk
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $39
+                        </p>
+                        <div class="stockbox" id="stockbox">
+                            In stock
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $39
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku05" id="sku05">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn5">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn5-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Notebook Set
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-105 / Home & Desk
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $18
+                        </p>
+                        <div class="stockbox" id="stockbox">
+                            In stock
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $18
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku06" id="sku06">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn6">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn6-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Travel Pouch
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-106 / Accessories
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $26
+                        </p>
+                        <div class="stockbox" id="stockbox">
+                            In stock
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $26
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku07" id="sku07">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn7">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn7-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Warm Socks
+                        </p>
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-107 / Apparel
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $16
+                        </p>
+                        <div class="stockbox2prod" id="stockbox2prod">
+                            Only 1 left
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $16
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sku08" id="sku08">
+            <img src="./Assets/cross-small-svgrepo-com.svg" alt="" class="closesku" id="close-btn8">
+            <img src="./Assets/cross-small-svgrepo-com-2.svg" alt="" srcset="" class="closeskudark" id="close-btn8-dark">
+            <div class="productcard01" id="productcard01">
+                <div class="prodimgslot" id="prodimgslot">
+                    PRODUCT IMAGE SLOT
+                </div>
+                <div class="proddtlsdiv">
+                    <div class="textbox">
+                        <p class="prdhdr" id="prdhdr">
+                            Phone Stand
+                        <p class="prdcodeandname" id="prdcodeandname">
+                            SKU-108 / Accessories
+                        </p>
+                        <p class="prdprice" id="prdprice">
+                            $24
+                        </p>
+                        <div class="stockbox" id="stockbox">
+                            In stock
+                        </div>
+                        <p class="prddescr" id="prddescr">
+                            Everyday reusable carry-all. Neutral design, practical <br>utility.
+                        </p>
+                    </div>
+                    <div class="buttonscont">
+                        <p class="qtytxt" id="qtytxt">
+                            Quantity
+                        </p>
+                        <div class="addrmvbutton">
+                            <button class="removebtn" id="removebtn">
+                                -
+                            </button>
+                            <div class="quantitydiv" id="quantitydiv">
+                                0
+                            </div>
+                            <button class="adbutton" id="adbutton">
+                                +
+                            </button>
+                        </div>
+                        <button class="addcrt" id="addcrt">
+                            Add to cart - $24
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="index.js"></script>
+</html>
+
+<!--   
+
+Apparel (warm socks)
+Accessories (Canvas tote, Phone stand, Travel Pouch)
+Home & desk (Tea, Steel Bottle, Desk Organizer, Notebook Set)
+
+stockbox3prod - red color
+stockbox - green color
+stockbox3prod - yellow color
+-->
